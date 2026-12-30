@@ -1,0 +1,5 @@
+# Only needed to rebuild the pretrained feature cache in extract_resnet.py and extract_dino.py.
+# Versions used in the separate Python 3.10 feature extraction environment.
+numpy>=1.24
+torch==2.5.1
+torchvision==0.20.1
